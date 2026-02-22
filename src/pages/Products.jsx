@@ -267,6 +267,8 @@ const ProductCard = ({ product, categoryId, addToCart }) => {
                         src={imageSrc}
                         alt={product.name}
                         className="product-image"
+                        loading="lazy"
+                        decoding="async"
                         onError={() => setImageError(true)}
                     />
                 ) : (

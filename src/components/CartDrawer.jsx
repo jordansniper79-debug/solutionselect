@@ -90,7 +90,7 @@ const CartDrawer = () => {
                                                     animate={{ opacity: 1, y: 0 }}
                                                     exit={{ opacity: 0, scale: 0.9 }}
                                                 >
-                                                    <img src={img || '/placeholder.png'} alt={item.name} className="cart-item-thumbnail" />
+                                                    <img src={img || '/placeholder.png'} alt={item.name} className="cart-item-thumbnail" loading="lazy" decoding="async" />
                                                     <div className="cart-item-info">
                                                         <span className="cart-item-name">{item.name}</span>
                                                         <span className="cart-item-meta">عينة مجانية</span>

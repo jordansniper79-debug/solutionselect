@@ -186,7 +186,7 @@
             rgba(0, 0, 0, 0.35) 40%,
             rgba(0, 0, 0, 0.15) 75%,
             rgba(0, 0, 0, 0.05) 100%),
-        url("../assets/banners/kitchen-banner.jpg") !important;
+        url("../assets/banners/kitchen-banner.webp") !important;
     background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
@@ -207,7 +207,7 @@
             rgba(0, 0, 0, 0.35) 40%,
             rgba(0, 0, 0, 0.15) 75%,
             rgba(0, 0, 0, 0.05) 100%),
-        url("../assets/banners/housekeeping-hero-desktop.png") !important;
+        url("../assets/banners/housekeeping-hero-desktop.webp") !important;
     background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
@@ -228,7 +228,7 @@
             rgba(0, 0, 0, 0.35) 40%,
             rgba(0, 0, 0, 0.15) 75%,
             rgba(0, 0, 0, 0.05) 100%),
-        url("../assets/banners/laundry-hero-desktop.png") !important;
+        url("../assets/banners/laundry-hero-desktop.webp") !important;
     background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
@@ -249,7 +249,7 @@
             rgba(0, 0, 0, 0.35) 40%,
             rgba(0, 0, 0, 0.15) 75%,
             rgba(0, 0, 0, 0.05) 100%),
-        url("../assets/banners/cip-hero-desktop.png") !important;
+        url("../assets/banners/cip-hero-desktop.webp") !important;
     background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
@@ -427,7 +427,7 @@
 
     /* Housekeeping Specific Image (Mobile) */
     .page-products #housekeeping .accordion-header {
-        background-image: url("../assets/banners/housekeeping-hero-mobile.png") !important;
+        background-image: url("../assets/banners/housekeeping-hero-mobile.webp") !important;
         background-size: 100% 190px !important;
         background-position: center top !important;
         background-repeat: no-repeat !important;
@@ -435,7 +435,7 @@
 
     /* Laundry Specific Image (Mobile) */
     .page-products #laundry .accordion-header {
-        background-image: url("../assets/banners/laundry-hero-mobile.png") !important;
+        background-image: url("../assets/banners/laundry-hero-mobile.webp") !important;
         background-size: 100% 190px !important;
         background-position: center top !important;
         background-repeat: no-repeat !important;
@@ -443,7 +443,7 @@
 
     /* CIP Specific Image (Mobile) */
     .page-products #cip .accordion-header {
-        background-image: url("../assets/banners/cip-hero-mobile.png") !important;
+        background-image: url("../assets/banners/cip-hero-mobile.webp") !important;
         background-size: 100% 190px !important;
         background-position: center top !important;
         background-repeat: no-repeat !important;

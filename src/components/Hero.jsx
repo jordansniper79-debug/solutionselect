@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import '../styles/Home.css';
-import heroImage from '../assets/hero_fleet.jpg';
+import heroImage from '../assets/hero_fleet.webp';
 
 const Hero = () => {
     return (
