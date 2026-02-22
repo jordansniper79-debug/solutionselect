@@ -1,0 +1,298 @@
+/* Header Main Container */
+.header {
+    background: rgba(255, 255, 255, 0.95);
+    /* White Glass */
+    backdrop-filter: blur(12px);
+    /* Strong Blur */
+    -webkit-backdrop-filter: blur(12px);
+    height: 110px;
+    /* Increased from 100px */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    /* Subtle separation */
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.header.scrolled {
+    height: 100px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.header-container {
+    display: grid;
+    /* Grid for perfect 3-column layout */
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 var(--spacing-md);
+    position: relative;
+    direction: rtl;
+    /* Ensure RTL flow */
+}
+
+/* 1. Logo Section (Right in RTL) */
+.header-logo {
+    display: flex;
+    justify-content: flex-start;
+    /* Align Right visually in RTL */
+    align-items: center;
+}
+
+.logo-link {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    background: transparent !important;
+    z-index: 1001;
+}
+
+.logo-image {
+    height: 92px;
+    /* MAXIMUM size ++ */
+    width: auto;
+    object-fit: contain;
+    display: block;
+    transition: height 0.3s ease;
+    mix-blend-mode: multiply;
+}
+
+.header.scrolled .logo-image {
+    height: 80px;
+    /* Slightly smaller on scroll */
+}
+
+
+/* 2. Navigation Section (Center) */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.nav-links {
+    color: #004a99;
+    text-decoration: none;
+    padding: 0.5rem 0;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    position: relative;
+    transition: all 0.3s ease;
+    /* Smooth transition for all props */
+    white-space: nowrap;
+    display: inline-block;
+    /* Required for transform */
+}
+
+.nav-links:hover,
+.nav-links.active-link {
+    color: var(--color-secondary);
+    /* Cyan/Sky Blue like button */
+    transform: translateY(-2px);
+    /* Lift effect */
+}
+
+.nav-links.active-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background-color: var(--color-secondary);
+    border-radius: 2px;
+}
+
+/* 3. Actions Section (Left in RTL) */
+.header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    /* Align Left visually in RTL */
+    gap: 1.5rem;
+}
+
+/* Request Quote Button in Header */
+.btn-quote {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+    /* PREVENT WRAPPING */
+}
+
+.btn-quote:hover {
+    background-color: var(--color-secondary);
+    /* Lighter/Brighter on hover */
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.nav-cart-icon {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* Mobile Icon */
+.mobile-icon {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--color-text-dark);
+    margin-right: 1rem;
+}
+
+
+
+@media screen and (max-width: 1100px) {
+    .header-container {
+        display: flex;
+        /* Force Flex */
+        justify-content: space-between;
+        /* Spread items */
+        align-items: center;
+        padding: 0 1.5rem;
+        /* More padding */
+        width: 100%;
+    }
+
+    .header-logo {
+        flex-grow: 1;
+        /* Take up available space */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* create context for centering if needed, but flex-grow 1 works best with space-between */
+    }
+
+    /* Tablet Logo */
+    @media screen and (min-width: 769px) and (max-width: 1023px) {
+        .logo-image {
+            height: 48px;
+            /* Tablet: 40-48px */
+            width: auto;
+        }
+    }
+
+    /* Mobile Logo */
+    @media screen and (max-width: 768px) {
+        .logo-image {
+            height: 32px;
+            /* Mobile: 28-36px range */
+            width: auto;
+        }
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        /* Drawer style, not full width */
+        max-width: 300px;
+        height: 100vh;
+        background: white;
+        /* Solid background */
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: 6rem;
+        /* Space for close button */
+        gap: 1.5rem;
+        transition: right 0.4s ease;
+        z-index: 999;
+    }
+
+    .nav-menu.active {
+        right: 0;
+    }
+
+    .nav-links {
+        color: var(--color-text-dark);
+        font-size: 1.2rem;
+        padding: 1rem 2rem;
+        border-bottom: 1px solid #f0f0f0;
+        text-align: right;
+        /* RTL standard */
+        width: 100%;
+        display: block;
+    }
+
+    .mobile-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        /* Touch target */
+        height: 48px;
+        font-size: 1.5rem;
+        z-index: 1002;
+        color: var(--color-primary);
+        cursor: pointer;
+    }
+
+    .nav-cart-icon {
+        z-index: 1002;
+        /* Ensure cart is clickable */
+    }
+
+    .header-actions {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    .btn-quote {
+        display: none;
+        /* Hide toggle button in header */
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 80px;
+        /* Mobile header taller for logo */
+        padding: 0 16px;
+    }
+
+    .header-logo {
+        flex: 0 0 auto;
+        margin: 0;
+    }
+
+    .logo-image {
+        height: 60px;
+        /* Mobile MAX ++ */
+        width: auto;
+        object-fit: contain;
+        display: block;
+    }
+
+    /* Important: Do not use order or flex: 1 */
+}

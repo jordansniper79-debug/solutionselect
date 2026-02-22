@@ -1,0 +1,119 @@
+/* Static Centered Layout */
+.feature-carousel-container {
+    width: 100%;
+    padding: 2rem 1rem;
+    direction: rtl;
+    display: flex;
+    justify-content: center;
+    background: transparent;
+}
+
+.carousel-viewport {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.carousel-track-static {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    /* Allow wrapping on small screens */
+    gap: 2rem;
+    width: 100%;
+}
+
+.carousel-card-wrapper {
+    flex: 1;
+    min-width: 280px;
+    /* Minimum width before wrapping */
+    max-width: 320px;
+    /* Maximum width for elegance */
+    display: flex;
+    justify-content: center;
+}
+
+.carousel-card {
+    width: 100%;
+    background: white;
+    padding: 2.5rem 2rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100%;
+    /* Fill wrapper height */
+    direction: rtl;
+    transition: box-shadow 0.3s ease;
+}
+
+.carousel-card:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    /* Enhanced hover shadow */
+}
+
+.card-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background: var(--color-background);
+    color: var(--color-primary);
+    font-size: 2.5rem;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--color-primary-dark);
+    margin-bottom: 1rem;
+}
+
+.card-desc {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.15rem;
+    /* Larger for readability */
+    color: var(--color-text-light);
+    /* Uses new darker slate */
+    line-height: 1.7;
+    font-weight: 600;
+    /* Semi-bold for clarity */
+}
+
+.card-decoration {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .carousel-track-static {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carousel-card-wrapper {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .feature-carousel-container {
+        padding: 2rem 1rem;
+    }
+}

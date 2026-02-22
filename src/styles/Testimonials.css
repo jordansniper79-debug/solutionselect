@@ -1,0 +1,125 @@
+.page-testimonials {
+    padding: 12rem 1rem 6rem;
+    /* Increased top padding */
+    background: #f9fafb;
+    /* Light clean background */
+}
+
+.testimonials-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.testimonials-header h1 {
+    font-size: 3rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 1rem;
+    font-family: 'Cairo', sans-serif;
+}
+
+.testimonials-header p {
+    font-size: 1.2rem;
+    color: var(--color-text-light);
+    font-family: 'Cairo', sans-serif;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    gap: 2.5rem;
+    max-width: 100%;
+    /* Allow full width */
+    margin: 0 auto;
+    padding: 0 10%;
+    /* Center with side padding */
+}
+
+.testimonial-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    /* Soft premium shadow */
+    position: relative;
+    border: 1px solid rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.quote-icon {
+    font-size: 2rem;
+    color: var(--color-primary);
+    /* Blue quote */
+    opacity: 0.2;
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    /* Top Right as requested */
+}
+
+.testimonial-text {
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    font-family: 'Cairo', sans-serif;
+    position: relative;
+    z-index: 2;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+
+.author-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-info h4 {
+    font-size: 1rem;
+    color: var(--color-primary-dark);
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+}
+
+.author-info p {
+    font-size: 0.85rem;
+    color: #888;
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+    .testimonials-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+
+    .testimonial-card {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .testimonials-header h1 {
+        font-size: 2.2rem;
+    }
+}

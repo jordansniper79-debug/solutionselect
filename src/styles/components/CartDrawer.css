@@ -1,0 +1,241 @@
+/* Cart Drawer / Sidebar Styles */
+
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    /* Darken slightly to focus attention */
+    backdrop-filter: blur(5px);
+    /* Strong blur for focus */
+    z-index: 10000;
+    /* High z-index to be on top of everything */
+    display: flex;
+    justify-content: flex-end;
+    /* Align drawer to the right (or left for RTL if flipped) */
+}
+
+/* In RTL, justify-content: flex-end puts it on the LEFT side visually if direction is RTL */
+/* Let's be explicit: we want it on a specific side. */
+/* For Arabic (RTL), "Start" is Right. "End" is Left. */
+/* Usually sidebars are on the "Start" or "End". Let's put it on the Left for Arabic (End). */
+
+.cart-drawer {
+    width: 400px;
+    max-width: 90%;
+    height: 100%;
+    background-color: #ffffff;
+    box-shadow: -5px 0 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+.cart-header {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #ffffff;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-top h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: var(--color-text-light);
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s;
+    padding: 0 0.5rem;
+}
+
+.close-btn:hover {
+    color: var(--color-secondary);
+}
+
+.clear-cart-btn {
+    align-self: flex-start;
+    background: none;
+    border: 1px dashed var(--color-danger);
+    color: var(--color-danger);
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.clear-cart-btn:hover {
+    background-color: rgba(220, 53, 69, 0.05);
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    /* Increased padding */
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    /* Rounded corners */
+    background-color: var(--color-surface);
+    /* Light gray bg for card */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-item:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+    border-color: var(--color-primary-light);
+}
+
+.cart-item-thumbnail {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--radius-sm);
+    object-fit: contain;
+    background-color: white;
+    padding: 0.25rem;
+    border: 1px solid var(--color-border);
+    mix-blend-mode: multiply;
+    /* Ensure transparent look */
+}
+
+.cart-item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.cart-item-name {
+    font-weight: 700;
+    color: var(--color-text-dark);
+    font-size: 0.95rem;
+}
+
+.cart-item-meta {
+    font-size: 0.8rem;
+    color: var(--color-text-light);
+}
+
+.remove-btn {
+    color: var(--color-text-light);
+    font-size: 1rem;
+    padding: 0.5rem;
+    cursor: pointer;
+    transition: color 0.2s;
+    opacity: 0.7;
+}
+
+.remove-btn:hover {
+    color: var(--color-danger);
+    opacity: 1;
+}
+
+.empty-cart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+    color: var(--color-text-light);
+    gap: 1.5rem;
+}
+
+.cart-footer {
+    padding: 1.5rem;
+    border-top: 1px solid var(--color-border);
+    background-color: #ffffff;
+}
+
+.cart-note {
+    background-color: #f0f7ff;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    color: var(--color-primary);
+    border-right: 3px solid var(--color-primary);
+    line-height: 1.6;
+}
+
+/* Modal Overlay (Generic) */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    z-index: 11000;
+    /* Above drawer */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: var(--shadow-xl);
+}
+
+.modal-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.modal-title {
+    font-size: 1.5rem;
+    color: var(--color-text-dark);
+    margin-bottom: 1rem;
+}
+
+.modal-text {
+    color: var(--color-text-light);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}

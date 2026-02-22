@@ -1,0 +1,275 @@
+/* Hero Section - Standard Modern */
+.hero {
+    position: relative;
+    height: auto;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: var(--color-background);
+    padding-top: 120px;
+    /* Space for the absolute header to NOT cover content immediately if needed, or 0 if full BG */
+    /* Removed negative margins */
+}
+
+.hero-bg-accent {
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 60vw;
+    height: 60vw;
+    background: radial-gradient(circle, rgba(0, 74, 153, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+    z-index: 1;
+    filter: blur(40px);
+}
+
+.hero-bg-accent-2 {
+    position: absolute;
+    bottom: -10%;
+    left: -10%;
+    width: 50vw;
+    height: 50vw;
+    background: radial-gradient(circle, rgba(0, 168, 225, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+    z-index: 1;
+    filter: blur(40px);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    width: 100%;
+    max-width: 1000px;
+    padding: 0 var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-title {
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    font-weight: 800;
+    color: var(--color-primary-dark);
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    margin-bottom: 2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.hero-description {
+    font-size: 1.25rem;
+    color: var(--color-text-light);
+    margin-bottom: 3rem;
+    max-width: 700px;
+    margin-bottom: 3rem;
+    max-width: 700px;
+    line-height: 1.6;
+}
+
+/* Hero Image Control */
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    /* Desktop: Focus on cars */
+}
+
+
+
+.hero-buttons {
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+/* === Hero Responsive Typography & Layout === */
+.hero-card-mobile {
+    margin-top: -80px;
+    position: relative;
+    z-index: 10;
+    background: rgba(255, 255, 255, 1);
+    padding: 4rem 2rem;
+    border-radius: 30px;
+    box-shadow: 0 30px 60px -10px rgba(0, 0, 0, 0.15);
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    min-height: auto;
+}
+
+.hero-title-text {
+    font-family: 'Cairo', sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    color: #004a99;
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #00a8e1;
+    margin-bottom: 2rem;
+    letter-spacing: 1px;
+}
+
+.hero-desc-text {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 2.5rem;
+    line-height: 1.8;
+}
+
+.hero-btn-group {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+
+/* Features Section - Vertical Layout */
+.features-section {
+    padding: var(--spacing-xl) 0;
+    background-color: #f9fafb;
+    /* Match Hero BG */
+}
+
+.features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.feature-row {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-row:hover {
+    transform: translateX(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border-color: var(--color-primary-light);
+}
+
+.feature-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background: #eef6ff;
+    /* Light Blue BG */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin-left: 2rem;
+    /* Spacing from text (RTL) */
+    flex-shrink: 0;
+}
+
+.feature-content {
+    flex-grow: 1;
+    text-align: right;
+}
+
+.feature-title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--color-primary-dark);
+    margin-bottom: 0.5rem;
+    font-family: 'Cairo', sans-serif;
+}
+
+.feature-desc {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.feature-check {
+    color: var(--color-secondary);
+    font-size: 1.5rem;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.3s ease;
+    margin-right: 1.5rem;
+}
+
+.feature-row:hover .feature-check {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .hero-image {
+        height: clamp(220px, 35vh, 320px);
+        width: 100%;
+        max-width: 100%;
+        object-fit: cover;
+        object-position: center 80%;
+    }
+
+    /* FIX: Force wrapper to follow image height and remove component padding */
+    .hero-premium,
+    .hero-section,
+    .hero-image-wrapper {
+        height: auto !important;
+        /* Override 75vh inline */
+        min-height: 0 !important;
+        padding-bottom: 0 !important;
+        /* Override 4rem inline */
+        margin-bottom: 0 !important;
+    }
+
+    /* Small consistent spacing after hero content */
+    .hero-premium {
+        padding-bottom: 1.5rem !important;
+        /* 24px consistent spacing */
+    }
+}
+
+/* Hero Button Hover Effects */
+.btn-primary-premium:hover,
+.btn-outline-premium:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 15px 30px rgba(0, 74, 153, 0.4) !important;
+}
+
+/* Ensure transition works for the outline button which had limited inline transition */
+.btn-outline-premium {
+    transition: all 0.3s ease !important;
+}
+
+.btn-primary-premium {
+    transition: all 0.3s ease !important;
+}

@@ -1,0 +1,123 @@
+/* Import Google Fonts: Cairo (Arabic), Montserrat (Headings), Inter (Body) */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800;900&family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Fallback if variables fail, though variables.css should load first */
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+  direction: rtl;
+  /* Default to Arabic layout */
+  text-align: right;
+
+  background-color: var(--color-background);
+  color: var(--color-text);
+
+  /* Corporate Typography Standard */
+  font-family: var(--font-family-body), var(--font-family-arabic), sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  /* 1.6 Line height for readability */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headings Hierarchy */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-family-english), var(--font-family-arabic), sans-serif;
+  color: var(--color-text-dark);
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+h1 {
+  font-weight: 800;
+  /* Size is usually handled by component classes, but setting a default base */
+  font-size: 3.5rem;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 2.25rem;
+}
+
+h3 {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+/* Global Button Defaults (Base Reset) */
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Selection Color */
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-accent);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Utility: Image Optimization for Products */
+.product-image {
+  mix-blend-mode: multiply;
+  background-color: transparent !important;
+  /* Ensure transparent so it blends with white card */
+}
+
+/* Smooth Scrolling is handled by React/Lenis usually, but adding CSS fallback */
+html {
+  scroll-behavior: smooth;
+}
