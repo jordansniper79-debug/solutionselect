@@ -62,7 +62,7 @@ const Footer = () => {
                             <FaPhone className="contact-icon" />
                             <div className="contact-text">
                                 <span dir="ltr">+962 7 9947 7239</span>
-                                <span dir="ltr">+962 7 8561 5160</span>
+                                <span dir="ltr">+962 7 8563 5160</span>
                             </div>
                         </div>
                         <div className="contact-row">

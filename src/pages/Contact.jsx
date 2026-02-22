@@ -124,7 +124,7 @@ const Contact = () => {
                             <div className="info-content">
                                 <h3>رقم الهاتف</h3>
                                 <p dir="ltr">+962 7 9947 7239</p>
-                                <p dir="ltr">+962 7 8561 5160</p>
+                                <p dir="ltr">+962 7 8563 5160</p>
                             </div>
                         </div>
 
